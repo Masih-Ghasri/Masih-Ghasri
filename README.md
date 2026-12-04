@@ -57,6 +57,11 @@
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
+      <h4>🧠 <a href="https://github.com/Masih-Ghasri/MlOps">Proactive Smart HPA</a></h4>
+      <p><sub>Closed-loop Kubernetes autoscaler in Go &amp; Python with in-process ONNX forecasting (0.0018ms), quota borrowing, and drift-triggered retraining.</sub></p>
+      <sub><code>Go</code> · <code>Kubernetes</code> · <code>ONNX</code></sub>
+    </td>
+    <td width="33%" valign="top">
       <h4>🛒 <a href="https://github.com/Masih-Ghasri/RedWeb">RedWeb</a></h4>
       <p><sub>Event-driven e-commerce microservices in Go with Hexagonal Architecture, Outbox Pattern, RabbitMQ, and K8s + ArgoCD.</sub></p>
       <sub><code>Go</code> · <code>Kubernetes</code> · <code>RabbitMQ</code></sub>
@@ -65,11 +70,6 @@
       <h4>🐚 <a href="https://github.com/Masih-Ghasri/latv-sh">latv-sh</a></h4>
       <p><sub>Minimal, strict <strong>POSIX.1-2008</strong> Unix shell written in pure C99 with zero-warning compilation and automated tests.</sub></p>
       <sub><code>C99</code> · <code>POSIX</code> · ⭐ 1</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🕷️ <a href="https://github.com/Masih-Ghasri/Spider">Spider</a></h4>
-      <p><sub>Custom container orchestrator built from scratch in Go with Manager, Scheduler, Worker Nodes, and Docker SDK.</sub></p>
-      <sub><code>Go</code> · <code>Docker SDK</code> · <code>Chi</code></sub>
     </td>
   </tr>
   <tr>
